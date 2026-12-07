@@ -1,6 +1,6 @@
  <div align="center">
 
-# Luis May Moo
+# Luis May
 
 ### Software Developer | Full Stack Developer | Mobile Developer
 
